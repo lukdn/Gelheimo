@@ -22,7 +22,7 @@ public class GestorTelhas {
 		
 		this.pj = pj;
 		
-		telha = new Telha[10];
+		telha = new Telha[50];
 		mapatelha = new int [pj.maxmundocoluna][pj.maxmundohorizontal];
 		
 		getTileimage();
@@ -33,12 +33,38 @@ public class GestorTelhas {
 	
 	public void getTileimage() {
 			
-			setup(0, "relva", false);
-			setup(1, "tijolo", true);
-			setup(2, "agua", true);
-			setup(3, "terra2", false);
-			setup(4, "Arvore", true);
-			setup(5, "areia", false);
+			setup(0, "terra_1", false);
+			setup(1, "terra_2", false);
+			setup(2, "pedra_neve_1", true);
+			setup(3, "pedra_neve_2", true);
+			setup(4, "ceu", true);
+			setup(5, "nuvem_1", true);
+			setup(6, "nuvem_2", true);
+			setup(7, "pedra_1", true);
+			setup(8, "pedra_2", true);
+			setup(9, "pedra2_1", true);
+			setup(10, "pedra2_2", true);
+			setup(11, "pedra2_neve_1", true);
+			setup(12, "pedra2_neve_2", true);
+			setup(13, "neve_1", false);
+			setup(14, "neve_2", false);
+			setup(15, "arvore_1", true);
+			setup(16, "arvore_2", true);
+			setup(17, "arvore_neve_1", true);
+			setup(18, "arvore_neve_2", true);
+			setup(19, "montanha_1", true);
+			setup(20, "montanha_2", true);
+			setup(21, "montanha_3", true);
+			setup(22, "montanha_neve_1", true);
+			setup(23, "montanha_neve_2", true);
+			setup(24, "montanha_terra_1", true);
+			setup(25, "montanha_terra_2", true);
+			setup(26, "montanha_neve_3", true);
+			setup(27, "montanha_neve_4", true);
+			setup(28, "montanha_neve_5", true);
+			setup(29, "montanha_terra_3", true);
+			setup(30, "montanha_terra_4", true);
+			setup(31, "montanha_terra_5", true);
 	}
 	
 	

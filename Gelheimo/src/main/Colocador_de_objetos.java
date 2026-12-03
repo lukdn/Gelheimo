@@ -14,12 +14,12 @@ public class Colocador_de_objetos {
 	public void defineObjeto() {
 		
 		pj.obj[0] = new Objeto_chave(pj);
-		pj.obj[0].mundoX = 23 * pj.telhatamanho;
-		pj.obj[0].mundoY = 7 * pj.telhatamanho;		
+		pj.obj[0].mundoX = 20 * pj.telhatamanho;
+		pj.obj[0].mundoY = 35 * pj.telhatamanho;		
 		
 		pj.obj[1] = new objeto_portas(pj);
 		pj.obj[1].mundoX = 37 *	pj.telhatamanho;
-		pj.obj[1].mundoY = 7 * pj.telhatamanho;
+		pj.obj[1].mundoY = 20 * pj.telhatamanho;
 		
 	}
 

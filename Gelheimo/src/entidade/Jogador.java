@@ -42,8 +42,8 @@ public class Jogador extends Entidade{
 	
 	public void setDefaultValues() {
 		
-		mundox = pj.telhatamanho * 23;
-		mundoy = pj.telhatamanho * 21;
+		mundox = pj.telhatamanho * 35;
+		mundoy = pj.telhatamanho * 18;
 		velocidade = 4;
 		direcao = "baixo";
 		

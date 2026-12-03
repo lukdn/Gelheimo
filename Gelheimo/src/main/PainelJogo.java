@@ -24,8 +24,8 @@ public class PainelJogo extends JPanel implements Runnable{
 	public final int telaaltura = telhatamanho * horizontaltelamax;//576 pixels
 	
 	//Configurações do mundo 
-	public final int maxmundocoluna = 50;
-	public final int maxmundohorizontal = 50;
+	public final int maxmundocoluna = 70;
+	public final int maxmundohorizontal = 62;
 	public final int mundolargura = telhatamanho * maxmundocoluna;
 	public final int mundoaltura = telhatamanho * maxmundohorizontal;
 	
