@@ -1,2 +1,2 @@
-# Cardinal-World
+# Gelheimo
 Jogo de rpg para a PAP
